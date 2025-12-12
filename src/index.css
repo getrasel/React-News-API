@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&display=swap");
+:root {
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: #573b01;
+  background-color: #f0e8dd;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.bigColor {
+  color: #573b01;
+}
+.bigbg {
+  background-color: #573b01;
+}
+.bgcolor {
+  background-color: #9f700e;
+}
+.color {
+  color: #9f700e;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+a {
+  position: relative;
+  text-decoration: inherit;
+}
+a.active::before {
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  bottom: 0;
+  left: 50%;
+  transform: translate(-50%, 0);
+  background: #9f700e;
+}
+body {
+  font-family: "Noto Sans", sans-serif;
+  margin: 0;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #9f700e;
+}
+
+button {
+  cursor: pointer;
+}
